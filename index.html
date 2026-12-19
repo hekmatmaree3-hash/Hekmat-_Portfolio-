@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Hekmat Mohamed Elsayed | AI Engineer Portfolio</title>
+<style>
+:root{--bg:#f7f8fb;--card:#fff;--text:#1b2230;--muted:#5b6678;--accent:#1f3a5f;--accent2:#2f6fdf;--line:#dde2ea;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f141c;--card:#171e29;--text:#e8ecf3;--muted:#9aa6b8;--accent:#8db4f5;--accent2:#6aa0ff;--line:#2a3445;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0f141c;--card:#171e29;--text:#e8ecf3;--muted:#9aa6b8;--accent:#8db4f5;--accent2:#6aa0ff;--line:#2a3445;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:60px}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 -apple-system,"Segoe UI",Calibri,Arial,sans-serif}
+a{color:var(--accent2)}
+nav{position:sticky;top:0;z-index:5;background:var(--card);border-bottom:1px solid var(--line);display:flex;gap:18px;flex-wrap:wrap;justify-content:center;padding:12px 16px}
+nav a{text-decoration:none;color:var(--muted);font-weight:600;font-size:14px}
+nav a:hover{color:var(--accent2)}
+main{max-width:920px;margin:0 auto;padding:0 20px 60px}
+header{padding:56px 0 24px;text-align:center}
+h1{margin:0;font-size:clamp(30px,6vw,46px);color:var(--accent)}
+.role{font-size:clamp(16px,3vw,20px);font-weight:600;margin:6px 0 14px}
+.sub{color:var(--muted);max-width:640px;margin:0 auto 20px}
+.btns{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
+.btn{display:inline-block;padding:10px 18px;border-radius:8px;border:1px solid var(--accent2);text-decoration:none;font-weight:600}
+.btn.p{background:var(--accent2);color:#fff}
+section{padding-top:36px}
+h2{font-size:22px;color:var(--accent);border-bottom:2px solid var(--line);padding-bottom:6px;margin:0 0 18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px}
+.card h3{margin:0 0 4px;font-size:17px}
+.meta{color:var(--muted);font-size:14px;margin-bottom:8px}
+.card ul{margin:8px 0 0;padding-left:18px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.tag{background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:2px 10px;font-size:13px}
+.skill h3{font-size:15px;color:var(--accent);margin:0 0 8px}
+.cert{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+footer{text-align:center;color:var(--muted);font-size:14px;padding:30px 0}
+</style>
+</head>
+<body>
+<nav>
+<a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#certificates">Certificates</a><a href="#contact">Contact</a>
+</nav>
+<main>
+<header>
+<h1>Hekmat Mohamed Elsayed</h1>
+<div class="role">AI Engineer | Machine Learning &amp; Computer Vision</div>
+<p class="sub">Computer Engineering graduate and M.Sc. student in Alexandria, Egypt, building deep learning models for image classification.</p>
+<div class="btns">
+<a class="btn p" href="#projects">View projects</a>
+<a class="btn" href="mailto:hekmatmaree3@gmail.com">Email me</a>
+<a class="btn" href="https://www.linkedin.com/in/hekmat-mohammed-3a3bb5372">LinkedIn</a>
+</div>
+</header>
+
+<section id="about">
+<h2>About</h2>
+<p>I graduated in Computer Engineering from the Arab Academy for Science, Technology and Maritime Transport (AASTMT) in 2025 and am now studying for an M.Sc. in Computer Engineering. My work centers on machine learning and computer vision: I build models in Python and TensorFlow, use transfer learning with pretrained networks, and evaluate them with standard classification metrics. My graduation project was an IoT harvesting robot, and I have also built an Android fire-detection app, alongside AI data annotation, Flutter and workflow automation with n8n.</p>
+</section>
+
+<section id="projects">
+<h2>Projects</h2>
+<div class="grid">
+<div class="card"><h3>Smart &amp; Secure Harvesting</h3><div class="meta">Graduation project | AASTMT | 2025 | Team of six | Grade: A+</div><p>IoT and automation system for harvesting: a robotic arm and a web platform for real-time monitoring, control and data visualization.</p><ul><li>My part: the semi-smart automation system (the harvesting robot), built with a teammate</li><li>Dual-microcontroller design: ESP8266 (NodeMCU) for wireless communication and Arduino Nano for sensors and actuators</li><li>Four-wheel skid-steer drive, ultrasonic obstacle detection and a servo-driven 3D-printed gripper</li><li>Teammates built the AI ripeness and disease detection, the Node.js backend and the wireless sensor network</li></ul><div class="tags"><span class="tag">Arduino</span><span class="tag">ESP8266</span><span class="tag">IoT</span><span class="tag">Embedded C++</span><span class="tag">Robotics</span></div></div>
+<div class="card"><h3>Fire Guard App</h3><div class="meta">Mobile Applications course | Jan 2025 | Team of two</div><p>Android app with IoT hardware for real-time fire detection, evacuation guidance and emergency contact.</p><ul><li>Temperature sensor, flame sensor and buzzer connected through an ESP8266 module</li><li>Firebase authentication and Realtime Database</li><li>Google Maps evacuation routes, safety tips, alerts and a direct emergency contact screen</li></ul><div class="tags"><span class="tag">Android Studio</span><span class="tag">Firebase</span><span class="tag">Google Maps API</span><span class="tag">IoT</span></div></div>
+<div class="card"><h3>Human Action Detection</h3><div class="meta">Jan 2025 – Feb 2025 | Kaggle</div><p>Image classification of human actions (drinking, eating, fighting, dancing, clapping, laughing), comparing a custom CNN with MobileNetV2 transfer learning.</p><ul><li>Data augmentation: rotation, shifting, zoom, flip</li><li>Train-validation split and early stopping</li><li>Evaluation with accuracy, precision, recall, F1-score and confusion matrix</li></ul><div class="tags"><span class="tag">Python</span><span class="tag">TensorFlow</span><span class="tag">CNN</span><span class="tag">MobileNetV2</span></div></div>
+<div class="card"><h3>Real vs. Fake Face Detection</h3><div class="meta">Dec 2024 – Jan 2025 | Kaggle</div><p>Binary classifier that separates real from fake faces, using ImageNet-pretrained MobileNetV2 with fine-tuning.</p><ul><li>GlobalAveragePooling2D with a sigmoid output layer</li><li>SGD optimizer and early stopping</li><li>Evaluation with accuracy, loss, AUC-ROC, confusion matrix and classification report</li></ul><div class="tags"><span class="tag">Python</span><span class="tag">TensorFlow</span><span class="tag">Transfer learning</span></div></div>
+<div class="card"><h3>Sad vs. Angry Emotion Classification</h3><div class="meta">May 2025 | Deep learning</div><p>Image classification of sad and angry expressions. I compared a custom CNN with VGG16, MobileNetV2 and EfficientNetB0, and worked through overfitting across several experiment versions.</p><ul><li>Several model versions tested and compared</li><li>Transfer learning with pretrained networks</li></ul><div class="tags"><span class="tag">Python</span><span class="tag">TensorFlow</span><span class="tag">VGG16</span><span class="tag">EfficientNetB0</span></div></div>
+<div class="card"><h3>Pistachio Classification</h3><div class="meta">May 2025 | Machine learning</div><p>Classification of two pistachio varieties (Kirmizi and Siirt) from a public dataset, with a notebook and a presentation.</p><ul><li>Dataset-based classification workflow in Python</li><li>Results presented in a slide deck</li></ul><div class="tags"><span class="tag">Python</span><span class="tag">Machine learning</span><span class="tag">Data analysis</span></div></div>
+<div class="card"><h3>Software Engineering Course Projects</h3><div class="meta">AASTMT | 2023 – 2025</div><p>Applications built for software courses.</p><ul><li>Restaurant Management System (Web Engineering)</li><li>Clinics Management System (Advanced Programming)</li><li>Library Management System, with design diagrams (Introduction to Software Engineering)</li><li>Object-oriented programming project and report (OOP)</li></ul><div class="tags"><span class="tag">OOP</span><span class="tag">Web engineering</span><span class="tag">Software design</span></div></div>
+</div>
+<p style="margin-top:16px"><a class="btn" href="https://drive.google.com/drive/folders/1UI2PXvjZRBuPJV2cnh79viTXP_sBKjQq?usp=sharing">Browse all project files (Google Drive)</a></p>
+</section>
+
+<section id="skills">
+<h2>Skills</h2>
+<div class="grid">
+<div class="card skill"><h3>Programming</h3><div class="tags"><span class="tag">Python</span><span class="tag">C++</span><span class="tag">Java</span><span class="tag">SQL</span><span class="tag">Flutter</span><span class="tag">Node.js</span></div></div>
+<div class="card skill"><h3>Machine Learning &amp; AI</h3><div class="tags"><span class="tag">Supervised &amp; unsupervised learning</span><span class="tag">Deep learning (CNNs)</span><span class="tag">Transfer learning</span><span class="tag">Computer vision</span><span class="tag">Image processing</span><span class="tag">NLP</span><span class="tag">Model evaluation</span></div></div>
+<div class="card skill"><h3>Data Analysis</h3><div class="tags"><span class="tag">Pandas</span><span class="tag">NumPy</span><span class="tag">Matplotlib</span><span class="tag">Seaborn</span><span class="tag">Scikit-learn</span><span class="tag">Data visualization</span></div></div>
+<div class="card skill"><h3>Frameworks &amp; Tools</h3><div class="tags"><span class="tag">TensorFlow</span><span class="tag">Jupyter</span><span class="tag">Google Colab</span><span class="tag">Git</span><span class="tag">Kaggle</span><span class="tag">n8n</span><span class="tag">Android Studio</span><span class="tag">Firebase</span><span class="tag">Arduino</span></div></div>
+<div class="card skill"><h3>Databases &amp; Web</h3><div class="tags"><span class="tag">MongoDB</span><span class="tag">SQL</span><span class="tag">Database systems</span><span class="tag">Big data management</span><span class="tag">Web engineering</span><span class="tag">Mobile apps</span></div></div>
+<div class="card skill"><h3>Systems &amp; Hardware</h3><div class="tags"><span class="tag">Operating systems</span><span class="tag">Computer networks</span><span class="tag">Data security</span><span class="tag">IoT</span><span class="tag">ESP8266</span><span class="tag">Microprocessors</span><span class="tag">Digital logic</span><span class="tag">Control systems</span></div></div>
+<div class="card skill"><h3>Mathematics</h3><div class="tags"><span class="tag">Statistics</span><span class="tag">Probability</span><span class="tag">Linear algebra</span><span class="tag">Calculus</span><span class="tag">Numerical optimization</span></div></div>
+<div class="card skill"><h3>AI Data Annotation</h3><div class="tags"><span class="tag">Data annotation</span><span class="tag">Model output evaluation</span><span class="tag">Translation quality assessment</span></div></div>
+</div>
+</section>
+
+<section id="education">
+<h2>Education</h2>
+<div class="card" style="margin-bottom:16px">
+<h3>M.Sc. Computer Engineering</h3>
+<div class="meta">AASTMT, Alexandria | In progress</div>
+</div>
+<div class="card">
+<h3>B.Sc. Computer Engineering</h3>
+<div class="meta">AASTMT, Alexandria | 2020 – 2025 | GPA 3.00 / 4.00</div>
+<p>Relevant coursework: Introduction to AI, Image Processing and Pattern Recognition, Big Data Management, Database Systems, Data Structures, Object-Oriented Programming, Advanced Programming, Operating Systems, Computer Networks, Data Security, Numerical Methods, Operations Research, Mobile Applications, Web Engineering.</p>
+</div>
+</section>
+
+<section id="certificates">
+<h2>Certificates &amp; Training</h2>
+<div class="grid">
+<div class="card"><h3>AI Ambassadors Program</h3><div class="meta">National Telecommunication Institute (NTI) &amp; Engineers for a Sustainable Egypt | 2026</div></div>
+<div class="card"><h3>IoT Application Development</h3><div class="meta">Information Technology Institute (ITI) | Sep 2024 | 60 hours</div></div>
+<div class="card"><h3>Flutter Practical Training</h3><div class="meta">ICT Hub Egypt | Sep 2024 | 60 hours | Grade: Excellent</div></div>
+<div class="card"><h3>AI Applications in Security Systems</h3><div class="meta">HST (H Logic Security Technology) | Workshop | Nov 2024</div></div>
+<div class="card"><h3>Artificial Intelligence Training Program</h3><div class="meta">WE | Sep 2023</div></div>
+<div class="card"><h3>Academic Committee Staff Member</h3><div class="meta">Sciencetopia Project Season 2, Egyptian Syndicate of Scientific Professions | Aug – Sep 2022</div><p>Presented a full scientific research study to a specialized jury.</p></div>
+<div class="card"><h3>Scientific Research &amp; Soft Skills Training</h3><div class="meta">Sciencetopia Project, Egyptian Syndicate of Scientific Professions | Sep – Oct 2021</div></div>
+</div>
+</section>
+
+<section id="contact">
+<h2>Contact</h2>
+<div class="card">
+<p>Open to AI, machine learning and computer vision opportunities.</p>
+<p><a href="mailto:hekmatmaree3@gmail.com">hekmatmaree3@gmail.com</a><br>
+<a href="https://www.linkedin.com/in/hekmat-mohammed-3a3bb5372">linkedin.com/in/hekmat-mohammed-3a3bb5372</a><br>
+Alexandria, Egypt</p>
+</div>
+</section>
+</main>
+<footer>© 2026 Hekmat Mohamed Elsayed</footer>
+</body>
+</html>
